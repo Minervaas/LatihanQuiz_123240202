@@ -1,0 +1,44 @@
+<div id = "form">
+    <link rel="stylesheet" href="Home.css">
+    <nav id = "Header">
+                <a style = "text-align: center; color: rgb(242, 242, 234);">Komunitas Kucing |</a>
+                <a href ="Home.html"> Home </a>
+                <a href ="Daftar.html"> Daftar </a>
+                <a href ="Design.html"> Design</a>
+    </nav>
+    
+    <h2>
+        <b>
+            Pendaftaran Komunitas Kucing
+        </b>
+    </h2>
+    <form onsubmit = "return DahHabis()">
+        <label>
+            <b>
+                Nama Lengkap : 
+                <input type = "Text" required>
+            </b>
+        </label>
+            <br>
+        <label>
+            <b>
+                Tanggal Lahir : 
+                <input type="date">
+            </b>
+        </label>
+            <br>
+        <label>
+            <b>
+                Kelompok Umur : 
+                <select>
+                    <option value="Anak-Anak">Anak-Anak</option>
+                    <option value="Remaja">Remaja</option>
+                    <option value="Dewasa">Dewasa</option>
+                </select>
+            </b>
+        </label>
+            <br>
+        <button type="Submit" href ="#Aksi" onclick=" showPage('Aksi')">Dah Kelar</button>
+
+    </form>
+</div>
